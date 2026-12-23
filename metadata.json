@@ -1,0 +1,6 @@
+{
+  "name": "AsmrVip",
+  "description": "မြန်မာဘာသာဖြင့် Anime စတိုင် ASMR ပုံ၊ ဗီဒီယို Prompt နှင့် ဗီဒီယိုများ ဖန်တီးပေးသော မိုဘိုင်း PWA စတူဒီယို။",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

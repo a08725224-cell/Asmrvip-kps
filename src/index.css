@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #faf6f1;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3ece4;
+  --ink-primary: #1d2230;
+  --ink-secondary: #535b6d;
+  --ink-muted: #767d8e;
+  --accent-sakura: #d94b63;
+  --accent-sakura-hover: #be3950;
+  --accent-indigo: #2c3e63;
+  --border-hairline: rgba(29, 34, 48, 0.09);
+}
+
+html {
+  font-family: "Noto Sans Myanmar", "Plus Jakarta Sans", system-ui, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-display {
+  font-family: "Outfit", "Noto Sans Myanmar", sans-serif;
+}
+
+.font-body {
+  font-family: "Noto Sans Myanmar", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* Safe area padding for iOS notch / home indicator */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Subtle range slider styling matching warm sakura anime palette */
+input[type="range"].asmr-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #e6ddd2;
+  outline: none;
+}
+
+input[type="range"].asmr-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #d94b63;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(29, 34, 48, 0.18);
+  cursor: pointer;
+}
+
+input[type="range"].asmr-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #d94b63;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(29, 34, 48, 0.18);
+  cursor: pointer;
+}
+
+/* Smooth scrolling & subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(29, 34, 48, 0.16);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
